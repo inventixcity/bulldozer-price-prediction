@@ -60,16 +60,17 @@ Raw Data → Feature Engineering → Train/Validation Split → Model Training �
 bulldozer-price-prediction/
 ├── 📓 buldozer_price_prediction.ipynb    # Main analysis notebook
 ├── 📊 data/                              # Dataset directory
-│   ├── Train.csv                         # Training data (400K+ records)
-│   ├── Valid.csv                         # Validation data
-│   ├── Test.csv                          # Test data for final predictions
-│   ├── Data Dictionary.xlsx              # Feature descriptions
-│   ├── Machine_Appendix.csv              # Equipment specifications
-│   └── 🗜️ Preprocessed datasets          # Various processed formats
-├── 🤖 randomforest_regressor_best_RMSLE.pkl  # Saved best model
-├── 📄 predictions.csv                    # Final test predictions
+│   ├── Data Dictionary.xlsx              # Feature descriptions  
+│   ├── median_benchmark.csv              # Benchmark results
+│   ├── random_forest_benchmark_test.csv  # Model benchmarks
+│   ├── test_predictions.csv              # Final predictions
+│   └── 🗜️ Note: Large data files (Train.csv, Valid.csv, etc.) 
+│       are excluded from repo due to GitHub size limits
+├── 📄 requirements.txt                   # Python dependencies
 └── 📋 README.md                          # Project documentation
 ```
+
+> **📝 Note**: Large dataset files (Train.csv, Valid.csv, Test.csv, etc.) are not included in this repository due to GitHub's file size limitations. The original datasets can be obtained from the Kaggle competition or similar bulldozer auction data sources.
 
 ## 🚀 Key Features & Methodology
 
